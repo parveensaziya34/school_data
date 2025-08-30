@@ -1,0 +1,2 @@
+# This file ensures the schoolImages directory is tracked by git
+# Actual uploaded images will be stored here but should be ignored by git
